@@ -6,7 +6,7 @@ I love developing everything in Go (mostly backend) and expanding my stack to in
 
 ## 🧑‍💻 About Me
 
-I'm a 2nd-year student at **Innopolis University**, majoring in **Computer and Engineering Sciences**.  
+I'm a 3rd-year student at **Innopolis University**, majoring in **Computer and Engineering Sciences**.  
 That's pretty much all you need to know about me... for now 🤫
 
 ---
