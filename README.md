@@ -1,49 +1,43 @@
-# 👋 Hello, my name is Daniil!
+# Hey, I'm Daniil 👋
 
-I love developing everything in Go and expanding my stack to infinity! ♾️  
+I'm a Go developer at **Orion Soft**, working on the Nova team.
+I also study Computer and Engineering Sciences at **Innopolis University**.
 
----
+Most of my work involves writing Kubernetes operators and developing
+a secrets management system. Lately, I've been spending quite a bit of
+time on authentication, storage and disaster recovery.
 
-## 🧑‍💻 About Me
+I'm curious about how things work under the hood, especially when it
+comes to distributed systems, operating systems and compilers.
 
-I'm a 3rd-year student at **Innopolis University**, majoring in **Computer and Engineering Sciences**.  
-That's pretty much all you need to know about me... for now 🤫
+## What I'm building
 
----
+In my spare time, I'm working on [Kubiad](https://github.com/FunnyFoXD/kubiad),
+a small programming language and compiler that generates Kubernetes
+operators in Go.
 
-## 🛠️ My Tech Stack
+Apparently, writing Kubernetes operators at work wasn't enough for me.
 
-### 💡 Languages & Frameworks:
-- **Go** — my main language of choice  
-- Go Web Frameworks: `Chi`, `Gin`
-- Go external libs: `Viper`, `Zap`
-- Go kubernetes tools/libs: `kubebuiler`, `k8s.io/...`, `sigs.k8s.io/...`
-- ORM & Messaging: `gORM`, `Apache Kafka`  
-- Working with databases
+## Tech stack
 
-### 🧰 DevOps:
-- Scripting & Shell: `Bash`  
-- Containerization: `Docker`
-- Orchestration: `Docker Compose`, `Kubernetes`, `Nova`
-- OS: Unix-based systems
-- Authorization: `Ldap (Lldap)`, `Keycloak`
+| Area | Technologies |
+|---|---|
+| Languages | Go, Bash, SQL |
+| Backend | Chi, Gin, GORM, Kafka |
+| Cloud Native | Kubernetes, Kubebuilder, controller-runtime, Helm, Docker |
+| Databases | PostgreSQL, Redis, MySQL, SQLite |
+| Observability | Prometheus, Grafana, Loki, Zap |
+| Infrastructure | Linux, Ansible, Nginx, GitLab CI/CD |
+| Identity & Access | LDAP, Keycloak, OIDC |
 
-### 🗄️ Databases:
-- `PostgreSQL`  
-- `Redis`
-- `SQLite`
-- `MySQL`
+## Outside of work
 
-### 🪵 Logging:
-- `Prometheus`
-- `Grafana`
+I enjoy photography, finding constellations in the night sky and reading
+the stories behind their names. I even borrow star names for my characters
+in games sometimes :)
 
-### 🌐 Networking & Admin:
-- Reverse proxy & Web server: `Nginx`
+My favorite cluster is the Pleiades. Great uptime, zero YAML!
 
----
+## Get in touch
 
-## 📬 Contact Me
-
-- Telegram: [@FunnyFoXD](https://t.me/FunnyFoXD)
-- Email: tskhe_daniil@mail.ru
+[Telegram](https://t.me/FunnyFoXD) · [Email](mailto:tskhe_daniil@mail.ru)
