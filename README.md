@@ -18,7 +18,7 @@ operators in Go.
 
 Apparently, writing Kubernetes operators at work wasn't enough for me.
 
-## Tech stack
+## 🛠️ Tech stack
 
 | Area | Technologies |
 |---|---|
@@ -30,14 +30,14 @@ Apparently, writing Kubernetes operators at work wasn't enough for me.
 | Infrastructure | Linux, Ansible, Nginx, GitLab CI/CD |
 | Identity & Access | LDAP, Keycloak, OIDC |
 
-## Outside of work
+## 🌌 Outside of work
 
 I enjoy photography, finding constellations in the night sky and reading
 the stories behind their names. I even borrow star names for my characters
 in games sometimes :)
 
-My favorite cluster is the Pleiades. Great uptime, zero YAML!
+> My favorite cluster is the Pleiades. Great uptime, zero YAML!
 
-## Get in touch
+## 📬 Get in touch
 
 [Telegram](https://t.me/FunnyFoXD) · [Email](mailto:tskhe_daniil@mail.ru)
