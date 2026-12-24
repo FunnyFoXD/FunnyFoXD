@@ -1,3 +1,5 @@
+![Pleiades](./pleiades.svg)
+
 # Hey, I'm Daniil 👋
 
 I'm a Go developer at **Orion Soft**, working on the Nova team.
@@ -10,11 +12,10 @@ time on authentication, storage and disaster recovery.
 I'm curious about how things work under the hood, especially when it
 comes to distributed systems, operating systems and compilers.
 
-## What I'm building
+## 🔧 What I'm building
 
-In my spare time, I'm working on [Kubiad](https://github.com/FunnyFoXD/kubiad),
-a small programming language and compiler that generates Kubernetes
-operators in Go.
+In my spare time, I'm building [Kubiad](https://github.com/FunnyFoXD/kubiad),
+a small language and compiler for generating Kubernetes operators in Go.
 
 Apparently, writing Kubernetes operators at work wasn't enough for me.
 
@@ -37,6 +38,8 @@ the stories behind their names. I even borrow star names for my characters
 in games sometimes :)
 
 > My favorite cluster is the Pleiades. Great uptime, zero YAML!
+
+[![The Pleiades](./pleiades-mini.svg)](./pleiades.svg)
 
 ## 📬 Get in touch
 
